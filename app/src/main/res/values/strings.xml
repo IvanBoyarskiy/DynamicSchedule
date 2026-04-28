@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">DynamicSchedule</string>
+    <string name="app_desc">Ваше расписание посуточно</string>
+    <string name="all_days">Все дни</string>
+</resources>

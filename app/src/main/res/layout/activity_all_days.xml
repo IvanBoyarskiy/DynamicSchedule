@@ -1,0 +1,232 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/primary"
+    tools:context=".AllDaysActivity">
+
+    <com.google.android.material.card.MaterialCardView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:backgroundTint="@color/background"
+        android:layout_margin="10dp"
+        app:cardCornerRadius="30dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_margin="10dp">
+
+            <TextView
+                android:id="@+id/textView"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="20dp"
+                android:layout_marginTop="30dp"
+                android:gravity="center"
+                android:text="@string/app_name"
+                android:textColor="@color/primary"
+                android:textSize="24sp"
+                android:textStyle="bold"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <TextView
+                android:id="@+id/textView2"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="20dp"
+                android:gravity="center"
+                android:text="@string/app_desc"
+                android:textColor="@color/secondary"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/textView" />
+
+            <View
+                android:id="@+id/view"
+                android:layout_width="match_parent"
+                android:layout_height="5dp"
+                android:layout_marginHorizontal="20dp"
+                android:layout_marginTop="10dp"
+                android:background="@color/primary"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/textView2" />
+
+    <HorizontalScrollView
+        android:id="@+id/scroll"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="20dp"
+        android:scrollbars="none"
+        android:overScrollMode="never"
+        android:layout_marginTop="70dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/view">
+
+            <com.google.android.material.chip.ChipGroup
+                android:id="@+id/week_day_chips"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                app:selectionRequired="true"
+                app:singleSelection="true">
+
+                <com.google.android.material.chip.Chip
+                    android:id="@+id/monday_chip"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:checkable="true"
+                    app:chipStrokeWidth="2dp"
+                    app:chipStrokeColor="@color/primary"
+                    app:chipBackgroundColor="@color/chip_selector"
+                    android:textSize="18sp"
+                    android:textColor="@color/chip_text"
+                    android:textStyle="bold"
+                    android:text="Понедельник"/>
+
+                <com.google.android.material.chip.Chip
+                    android:id="@+id/tuesday_chip"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:checkable="true"
+
+                    app:chipStrokeWidth="2dp"
+                    app:chipStrokeColor="@color/primary"
+                    app:chipBackgroundColor="@color/chip_selector"
+                    android:textSize="18sp"
+                    android:textColor="@color/chip_text"
+                    android:textStyle="bold"
+                    android:text="Вторник" />
+
+                <com.google.android.material.chip.Chip
+                    android:id="@+id/wednesday_chip"
+
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:checkable="true"
+
+                    app:chipStrokeWidth="2dp"
+                    app:chipStrokeColor="@color/primary"
+                    app:chipBackgroundColor="@color/chip_selector"
+                    android:textSize="18sp"
+                    android:textColor="@color/chip_text"
+                    android:textStyle="bold"
+                    android:text="Среда" />
+
+                <com.google.android.material.chip.Chip
+                    android:id="@+id/thursday_chip"
+
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:checkable="true"
+                    app:chipStrokeColor="@color/primary"
+
+                    app:chipStrokeWidth="2dp"
+                    app:chipBackgroundColor="@color/chip_selector"
+                    android:textSize="18sp"
+                    android:textColor="@color/chip_text"
+                    android:textStyle="bold"
+                    android:text="Четверг" />
+
+                <com.google.android.material.chip.Chip
+                    android:id="@+id/friday_chip"
+
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:checkable="true"
+
+                    app:chipStrokeWidth="2dp"
+                    app:chipStrokeColor="@color/primary"
+                    app:chipBackgroundColor="@color/chip_selector"
+                    android:textSize="18sp"
+                    android:textColor="@color/chip_text"
+                    android:textStyle="bold"
+                    android:text="Пятница" />
+
+                <com.google.android.material.chip.Chip
+                    android:id="@+id/saturday_chip"
+
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:checkable="true"
+
+                    app:chipStrokeWidth="2dp"
+                    app:chipStrokeColor="@color/primary"
+                    app:chipBackgroundColor="@color/chip_selector"
+                    android:textSize="18sp"
+                    android:textColor="@color/chip_text"
+                    android:textStyle="bold"
+                    android:text="Суббота" />
+
+                <com.google.android.material.chip.Chip
+                    android:id="@+id/sunday_chip"
+
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:checkable="true"
+
+                    app:chipStrokeWidth="2dp"
+                    app:chipStrokeColor="@color/primary"
+                    app:chipBackgroundColor="@color/chip_selector"
+
+                    android:textSize="18sp"
+                    android:textColor="@color/chip_text"
+                    android:textStyle="bold"
+                    android:text="Воскресенье" />
+
+            </com.google.android.material.chip.ChipGroup>
+
+    </HorizontalScrollView>
+
+            <com.google.android.material.card.MaterialCardView
+                android:id="@+id/materialCardView"
+                android:layout_width="match_parent"
+                android:layout_height="350dp"
+                android:layout_marginHorizontal="20dp"
+                android:layout_marginTop="10dp"
+                android:backgroundTint="@color/card"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/scroll">
+
+                <androidx.recyclerview.widget.RecyclerView
+                    android:id="@+id/list"
+                    android:layout_width="match_parent"
+                    android:layout_height="330dp"
+                    android:layout_margin="10dp"/>
+
+            </com.google.android.material.card.MaterialCardView>
+
+            <Button
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="70dp"
+                android:layout_marginHorizontal="40dp"
+                android:backgroundTint="@color/secondary"
+                android:textSize="18sp"
+                android:text="Добавить"
+                android:textColor="@color/card"
+                android:textStyle="bold"
+                android:onClick="NewTask"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/materialCardView" />
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+    </com.google.android.material.card.MaterialCardView>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
